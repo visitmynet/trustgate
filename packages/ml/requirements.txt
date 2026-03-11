@@ -1,0 +1,8 @@
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+scikit-learn==1.5.2
+xgboost==2.1.2
+numpy==2.1.2
+onnx==1.17.0
+skl2onnx==1.17.0
+pydantic==2.9.2

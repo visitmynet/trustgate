@@ -1,0 +1,132 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\citation{Imperva2024BotReport}
+\@writefile{toc}{\contentsline {section}{\numberline {I}Introduction}{1}{section.1}\protected@file@percent }
+\newlabel{sec:introduction}{{I}{1}{Introduction}{section.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {I-A}}Problem Statement}{1}{subsection.1.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {I-B}}Contributions}{1}{subsection.1.2}\protected@file@percent }
+\citation{Motoyama2010}
+\citation{Althouse2017JA3}
+\citation{W3C_WebCrypto}
+\citation{Althouse2017JA3}
+\citation{CF2024}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {I-C}}Paper Organization}{2}{subsection.1.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {II}Background and Motivation}{2}{section.2}\protected@file@percent }
+\newlabel{sec:background}{{II}{2}{Background and Motivation}{section.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-A}}The Evolution of Bot Detection}{2}{subsection.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-B}}Limitations of Existing Approaches}{2}{subsection.2.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces Effectiveness of representative bot detection techniques. Scores: 0 = ineffective, 1 = limited, 2 = moderate, 3 = strong.}}{2}{table.caption.1}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{tab:comparison}{{I}{2}{Effectiveness of representative bot detection techniques. Scores: 0 = ineffective, 1 = limited, 2 = moderate, 3 = strong}{table.caption.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-C}}Web Cryptography as Identity}{2}{subsection.2.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-D}}Relation to Prior Work}{2}{subsection.2.4}\protected@file@percent }
+\citation{Killourhy2009}
+\citation{Shen2012}
+\citation{Iliou2021}
+\citation{Back2002}
+\citation{Juels1999}
+\citation{W3C_DID}
+\citation{Nakash2024AgentAuth}
+\citation{anthropic2024}
+\citation{Sahoo2019}
+\citation{Vastel2018}
+\@writefile{toc}{\contentsline {section}{\numberline {III}Related Work}{3}{section.3}\protected@file@percent }
+\newlabel{sec:related}{{III}{3}{Related Work}{section.3}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {IV}Threat Model}{3}{section.4}\protected@file@percent }
+\newlabel{sec:threat}{{IV}{3}{Threat Model}{section.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-A}}Adversary Classes}{3}{subsection.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-B}}Attacker Goals}{3}{subsection.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-C}}Design Goals and Non-Goals}{3}{subsection.4.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-D}}Adversary Capabilities}{3}{subsection.4.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {V}System Design}{3}{section.5}\protected@file@percent }
+\newlabel{sec:design}{{V}{3}{System Design}{section.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-A}}Architecture Overview}{3}{subsection.5.1}\protected@file@percent }
+\citation{RFC8032,W3C_WebCrypto}
+\citation{Eckersley2010,Laperdrix2016}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces TrustGate vertical architecture pipeline. Each HTTP request passes through twelve implementation pipeline stages (Stage~0--Stage~11) before a decision is issued. These stages correspond to the eight conceptual defense layers (Layer~0--Layer~7) described in the subsections of Section~\ref {sec:design}; stages such as nonce replay detection and cold-start bootstrap are internal substages of Layer~1. Redis stores session state, cluster statistics, and rate-limiting buckets.}}{4}{figure.caption.2}\protected@file@percent }
+\newlabel{fig:architecture}{{1}{4}{TrustGate vertical architecture pipeline. Each HTTP request passes through twelve implementation pipeline stages (Stage~0--Stage~11) before a decision is issued. These stages correspond to the eight conceptual defense layers (Layer~0--Layer~7) described in the subsections of Section~\ref {sec:design}; stages such as nonce replay detection and cold-start bootstrap are internal substages of Layer~1. Redis stores session state, cluster statistics, and rate-limiting buckets}{figure.caption.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-B}}Layer 0: Verified Crawler Fast-Path}{4}{subsection.5.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-C}}Layer 1: Ephemeral Cryptographic Identity}{4}{subsection.5.3}\protected@file@percent }
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {1}{\ignorespaces TrustGate authentication headers}}{4}{lstlisting.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-D}}Layer 2: Behavioral Trust Engine}{4}{subsection.5.4}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {II}{\ignorespaces Behavioral features used in the TrustGate trust vector}}{4}{table.caption.3}\protected@file@percent }
+\newlabel{tab:features}{{II}{4}{Behavioral features used in the TrustGate trust vector}{table.caption.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-E}}Layer 3: Fingerprint Entropy Analysis}{4}{subsection.5.5}\protected@file@percent }
+\citation{Indyk1998LSH}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-F}}Layer 4: Cluster-Level Rate Limiting via Four-Band LSH}{5}{subsection.5.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-G}}Layer 5: Adaptive Proof-of-Work}{5}{subsection.5.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-H}}Layer 6: Decision Engine}{5}{subsection.5.8}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-I}}Layer 7: Federation Vouchers}{5}{subsection.5.9}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-J}}Integration}{5}{subsection.5.10}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VI}Formal Trust and Cost Models}{5}{section.6}\protected@file@percent }
+\newlabel{sec:formal}{{VI}{5}{Formal Trust and Cost Models}{section.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-A}}Overview}{5}{subsection.6.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-B}}Trust Score Computation}{5}{subsection.6.2}\protected@file@percent }
+\newlabel{prop:monotone}{{1}{5}{}{proposition.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-C}}Reputation Update}{6}{subsection.6.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-D}}Cluster Suspicion Penalty}{6}{subsection.6.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-E}}Token Bucket Rate Limiting}{6}{subsection.6.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-F}}Attacker Cost Model}{6}{subsection.6.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-G}}Superlinear Extraction Cost}{6}{subsection.6.7}\protected@file@percent }
+\newlabel{thm:cost}{{1}{6}{Superlinear Extraction Cost}{theorem.1}{}}
+\@writefile{toc}{\contentsline {paragraph}{\numberline {\mbox  {VI-G}0a}Legitimate Traffic}{6}{paragraph.6.7.0.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VII}Implementation}{6}{section.7}\protected@file@percent }
+\newlabel{sec:implementation}{{VII}{6}{Implementation}{section.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VII-A}}Monorepo Structure}{6}{subsection.7.1}\protected@file@percent }
+\citation{Shen2012}
+\citation{Killourhy2009}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VII-B}}Session Management and Cold-Start}{7}{subsection.7.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VII-C}}Cryptographic Implementation}{7}{subsection.7.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VII-D}}Behavioral Signal Collection}{7}{subsection.7.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VII-E}}Pipeline Performance}{7}{subsection.7.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VII-F}}Embedded Dashboard}{7}{subsection.7.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VII-G}}Open Source}{7}{subsection.7.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VIII}Evaluation}{7}{section.8}\protected@file@percent }
+\newlabel{sec:evaluation}{{VIII}{7}{Evaluation}{section.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VIII-A}}Experimental Setup}{7}{subsection.8.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VIII-B}}Detection Performance}{8}{subsection.8.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {III}{\ignorespaces Detection performance by adversary class (per-class evaluation, $n\!=\!2{,}500$ per adversary class, $n\!=\!10{,}000$ human; 95\% CI $\pm $1.5\% on adversary rates, $\pm $0.3\% on human FPR)}}{8}{table.caption.4}\protected@file@percent }
+\newlabel{tab:detection}{{III}{8}{Detection performance by adversary class (per-class evaluation, $n\!=\!2{,}500$ per adversary class, $n\!=\!10{,}000$ human; 95\% CI $\pm $1.5\% on adversary rates, $\pm $0.3\% on human FPR)}{table.caption.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VIII-C}}Layer Ablation}{8}{subsection.8.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {IV}{\ignorespaces Layer ablation: overall TPR with one layer disabled (60{,}000-session live benchmark; 30{,}000 bot + 30{,}000 human).}}{8}{table.caption.5}\protected@file@percent }
+\newlabel{tab:ablation}{{IV}{8}{Layer ablation: overall TPR with one layer disabled (60{,}000-session live benchmark; 30{,}000 bot + 30{,}000 human)}{table.caption.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VIII-D}}Overhead Measurement}{8}{subsection.8.4}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {V}{\ignorespaces TrustGate pipeline overhead ($n\!=\!100$K requests, 4-core VM, co-located Redis)}}{8}{table.caption.6}\protected@file@percent }
+\newlabel{tab:overhead}{{V}{8}{TrustGate pipeline overhead ($n\!=\!100$K requests, 4-core VM, co-located Redis)}{table.caption.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VIII-E}}Attacker Cost Analysis}{8}{subsection.8.5}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Theoretical extraction cost as a function of items extracted, derived from Theorem~\ref {thm:cost}. TrustGate converts the linear $O(Q)$ baseline into $\Theta (Q^{1.6})$, eliminating bot-farm economies of scale. At $Q\!=\!10{,}000$ items, $\mathcal  {A}_1$ cost is $10\times $ and $\mathcal  {A}_2$ cost is $30\times $ the undefended baseline.}}{8}{figure.caption.7}\protected@file@percent }
+\newlabel{fig:cost}{{2}{8}{Theoretical extraction cost as a function of items extracted, derived from Theorem~\ref {thm:cost}. TrustGate converts the linear $O(Q)$ baseline into $\Theta (Q^{1.6})$, eliminating bot-farm economies of scale. At $Q\!=\!10{,}000$ items, $\mathcal {A}_1$ cost is $10\times $ and $\mathcal {A}_2$ cost is $30\times $ the undefended baseline}{figure.caption.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VIII-F}}False Positive Analysis}{8}{subsection.8.6}\protected@file@percent }
+\citation{Dwork2006}
+\citation{Groth2016}
+\bibstyle{IEEEtran}
+\bibdata{references}
+\bibcite{Imperva2024BotReport}{1}
+\bibcite{Motoyama2010}{2}
+\bibcite{Althouse2017JA3}{3}
+\bibcite{W3C_WebCrypto}{4}
+\bibcite{CF2024}{5}
+\bibcite{Killourhy2009}{6}
+\bibcite{Shen2012}{7}
+\bibcite{Iliou2021}{8}
+\bibcite{Back2002}{9}
+\bibcite{Juels1999}{10}
+\bibcite{W3C_DID}{11}
+\bibcite{Nakash2024AgentAuth}{12}
+\bibcite{anthropic2024}{13}
+\bibcite{Sahoo2019}{14}
+\bibcite{Vastel2018}{15}
+\bibcite{RFC8032}{16}
+\bibcite{Eckersley2010}{17}
+\bibcite{Laperdrix2016}{18}
+\bibcite{Indyk1998LSH}{19}
+\bibcite{Dwork2006}{20}
+\bibcite{Groth2016}{21}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VIII-G}}Limitations}{9}{subsection.8.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {IX}Conclusion}{9}{section.9}\protected@file@percent }
+\newlabel{sec:conclusion}{{IX}{9}{Conclusion}{section.9}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IX-A}}Future Work}{9}{subsection.9.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{References}{9}{section*.8}\protected@file@percent }
+\gdef \@abspage@last{9}

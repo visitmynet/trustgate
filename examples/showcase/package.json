@@ -1,0 +1,15 @@
+{
+  "name": "trustgate-showcase",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@trustgate/client": "workspace:*",
+    "@trustgate/server": "workspace:*",
+    "express": "^4.21.0"
+  }
+}

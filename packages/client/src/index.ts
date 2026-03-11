@@ -1,0 +1,8 @@
+export { loadOrCreateIdentity, signRequest, generateNonce, signBehavioralBatch } from './identity/keys.js'
+export type { Identity, StoredIdentity } from './identity/keys.js'
+export { BehavioralCollector } from './behavioral/collector.js'
+export type { ComputedSignals } from './behavioral/signals.js'
+export { solveChallenge } from './pow/solver.js'
+export type { PowChallenge, PowSolution } from './pow/solver.js'
+export { installFetchInterceptor } from './intercept/fetch.js'
+export type { InterceptorOptions } from './intercept/fetch.js'
